@@ -1,0 +1,146 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.h5
+*.hdf5
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Rope
+.ropeproject
+
+# mkdocs
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 数据文件（不上传大文件）
+data/
+output/clustered_locations/
+output/cluster_visualizations/
+output/cluster_visualizations_dbscan/
+output/model/
+*.jpeg
+*.jpg
+*.png
+*.mat
+*.zip
+
+# 特征文件
+features/
+
+# 日志文件
+logs/
+*.log
+*.txt
+!requirements.txt
+!Readme.md
+
+# 训练输出
+cvcities/
+temp/
+
+# 模型文件
+models/dinov2-main/
+cvcities_base/backbones/facebookresearch_dinov2_main/
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# 系统文件
+Thumbs.db
+desktop.ini
+
+# 环境变量
+.env.local
+.env.*.local
+
+# 检查点文件
+checkpoints/
+*.checkpoint
+
+# 预训练权重（通常很大，使用 Git LFS 或外部链接）
+*.pth.tar
+*.pth
+!requirements.txt
+
+# 大文件标记（如果使用 Git LFS）
+*.pth filter=lfs diff=lfs merge=lfs -text
+*.pt filter=lfs diff=lfs merge=lfs -text
+*.ckpt filter=lfs diff=lfs merge=lfs -text
+

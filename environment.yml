@@ -1,0 +1,114 @@
+name: fedgeo
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  # Python 版本
+  - python=3.9
+  
+  # PyTorch 核心包（CUDA 11.8 版本）
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=11.8
+  
+  # 基础科学计算包
+  - numpy
+  - scipy
+  
+  # 图像处理
+  - pillow
+  - opencv
+  
+  # 数据科学
+  - pandas
+  - scikit-learn
+  - scikit-image
+  
+  # 可视化
+  - matplotlib
+  - seaborn
+  
+  # Jupyter 支持
+  - jupyter
+  - ipykernel
+  
+  # 工具包
+  - tqdm
+  - requests
+  - urllib3
+  - setuptools
+  - wheel
+  - pip
+  
+  # 通过 pip 安装的包（conda 中没有或版本不匹配）
+  - pip:
+    # 模型相关
+    - timm>=0.9.0
+    - transformers>=4.20.0  # 用于学习率调度器
+    
+    # DINOv2 相关
+    - einops>=0.6.0  # 用于 DINOv2 特征处理
+    - fvcore>=0.1.5  # Facebook Vision Core
+    - iopath>=0.1.9  # I/O Path utilities
+    
+    # 图像处理
+    - opencv-python>=4.5.0  # 如果 conda 版本不够新
+    - imageio>=2.9.0
+    - scikit-image>=0.19.0
+    
+    # 配置管理
+    - omegaconf>=2.1.0
+    - pyyaml>=6.0
+    - python-dotenv>=0.19.0
+    
+    # 数据格式
+    - h5py>=3.7.0
+    - tables>=3.7.0
+    
+    # 地理空间（可选，如果不需要可以注释掉）
+    - geopandas>=0.12.0
+    - shapely>=2.0.0
+    - fiona>=1.9.0
+    - pyproj>=3.4.0
+    - rasterio>=1.3.0
+    - earthpy>=0.9.0
+    
+    # 可视化增强（可选）
+    - plotly>=5.10.0
+    - kaleido>=0.2.1
+    - bokeh>=2.4.0
+    - altair>=4.2.0
+    - folium>=0.12.0
+    
+    # 工具库
+    - rich>=12.0.0  # 美化终端输出
+    - click>=8.0.0
+    - typer>=0.6.0
+    - pydantic>=1.10.0
+    - dataclasses-json>=0.5.7
+    - toml>=0.10.2
+    
+    # 性能分析
+    - joblib>=1.1.0
+    - psutil>=5.9.0
+    - memory-profiler>=0.60.0
+    - line-profiler>=3.5.0
+    
+    # 开发工具（可选）
+    - pytest>=7.1.0
+    - pytest-cov>=3.0.0
+    - black>=22.0.0
+    - flake8>=4.0.0
+    - isort>=5.10.0
+    - mypy>=0.950
+    
+    # 兼容性
+    - pathlib2>=2.3.7; python_version < '3.4'
+    
+    # 注意：xformers 是可选的，用于加速 DINOv2 训练
+    # 如果安装失败，代码会自动回退到标准实现
+    # 如果需要安装 xformers，请根据 CUDA 版本手动安装：
+    # pip install xformers  # 或使用预编译版本
